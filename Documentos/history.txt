@@ -1,0 +1,65 @@
+cd ../..
+dir
+mkdir Projetox
+cd Projetox
+dir]
+dir
+mkdir Documentos
+mkdir Códigos
+mkdir imagens
+mkdir RElatórios
+ren relatorios
+ren RElatórios relatorios
+dir
+cd Documentos
+cd ..
+cd Códigos
+notepad script1.txt &
+notepad script2.txt &
+echo "este é o arquivo script1" > script1.txt
+echo "Este é o arquivo script2" > script2.txt
+type script1.txt
+type script2.txt
+cp script1.txt > documentos
+xcopy script1.txt documentos
+ren script2.txt script_principal.txt
+mv script_principal.txt ../Relatórios
+move script_principal.txt ../Relatórios
+cd ..
+cd Códigos
+notepad lixeira.txt
+cd ..
+del imagens
+s
+dir
+rmdir imagens
+dir
+cd Códigos
+rmdir lixeira.txt
+del lixeira.txt
+cd ..
+tree
+tree /f
+echo "Este é um arquivo de teste" > Documentos/arquivo.txt
+cd Documentos
+dir
+copy /Y arquivo.txt ../Relatorios/novo_arquivo.txt
+copy /Y /?
+cd ..
+cd Documentos
+dir
+copy /Y arquivo.txt ../relatorios/ novo_arquivo.txt
+copy /Y arquivo.txt ..\Relatorios\novo_arquivo.txt
+cd ..
+del /?
+echo del /Q Codigos\*.txt > limpeza.bat
+dir
+type limpeza.bat
+limpeza.bat
+echo del /F > limpeza.bat
+type limpeza.bat
+echo del /F  *.txt 
+echo del /F  *.txt  > limpeza.bat
+type limpeza.bat
+doskey /history > history2.txt
+
